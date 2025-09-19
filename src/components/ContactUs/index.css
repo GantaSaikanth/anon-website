@@ -1,0 +1,117 @@
+.contact-us-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #212121;
+    background-size: cover;
+    padding: 10px 20px;
+    width: 90vw;
+}
+.brand-paragraph {
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 13.01px;
+    line-height: 15.61px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #999999;
+
+}
+
+.brand-info {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 16.8px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #787878;
+}
+.brand-name {
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 15.01px;
+    line-height: 18.01px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #FF8F9C;
+
+}
+.brand-container {
+    border-bottom: 1px solid #454545;
+    margin-bottom: 10px;
+}
+
+.category-head{
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 15.01px;
+    line-height: 18.01px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    border-bottom: 1px solid #FF8F9C;
+    margin-right: 10px;
+    width: 160px;
+}
+.payment-details {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 13.01px;
+    line-height: 15.61px;
+    letter-spacing: 1.2px;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #787878;
+
+}
+.payment-card-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.product-category-container {
+    display: flex;
+    flex-direction: column;
+    width: 248;
+    height: 206;    
+    opacity: 1;
+    width: 100%;
+
+}
+.product-delivery-details {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #454545;
+}
+.contact-address {
+    display: flex;
+    align-items: center;
+    width: 248;
+    height: 206;    
+    opacity: 1;
+    width: 200px;
+}
+@media screen and (min-width: 768px) {
+    .contact-us-container {
+        width: 100vw;
+    }
+    .product-delivery-details {
+        flex-direction: row;
+        align-items: center;
+    }
+    .product-category-container {
+        width: 20%;
+    }
+}

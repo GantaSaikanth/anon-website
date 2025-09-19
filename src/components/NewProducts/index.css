@@ -1,0 +1,68 @@
+.new-product-container {
+    padding-top: 1px;
+    padding-right: 1px;
+    padding-left: 1px;
+    border-radius: 10px;
+    border-width: 1px;
+    border: 1px solid #EDEDED;
+    margin: 10px;
+    padding: 10px;
+    width: 85vw;
+}
+
+.category-of-new-product {
+    font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 12px;
+line-height: 14.4px;
+letter-spacing: 0px;
+vertical-align: middle;
+text-transform: uppercase;
+color: #FF8F9C;
+    margin-left: 10px;
+}
+.new-product-heading {
+font-family: Poppins;
+font-weight: 300;
+font-style: Light;
+font-size: 13.01px;
+line-height: 15.61px;
+letter-spacing: 1px;
+vertical-align: middle;
+text-transform: capitalize;
+color: #787878;
+    margin-left: 10px;
+
+}
+.discounted-price {
+font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 16.8px;
+letter-spacing: 0px;
+vertical-align: middle;
+color: #212121;
+    margin-left: 10px;
+}
+.listed-prices {
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 16.8px;
+letter-spacing: 0px;
+vertical-align: middle;
+text-decoration: line-through;
+color: #787878;
+}
+.new-product-images {
+    width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+    .new-product-container {
+        width: 10vw;
+    }
+}
